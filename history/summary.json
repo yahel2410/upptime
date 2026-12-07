@@ -26,11 +26,11 @@
     "url": "$HA_URL",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "ha",
-    "status": "up",
+    "status": "down",
     "uptime": "78.61%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "91.92%",
+    "uptimeDay": "99.65%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "92.41%",
     "uptimeYear": "69.92%",
     "time": 784,
     "timeDay": 649,
@@ -155,7 +155,8 @@
       "2026-11-08": 1440,
       "2026-11-07": 1268,
       "2026-11-27": 276,
-      "2026-11-26": 61
+      "2026-11-26": 61,
+      "2026-12-07": 5
     }
   },
   {
@@ -175,7 +176,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-07": 356,
+      "2026-12-07": 573,
       "2026-12-06": 1440,
       "2026-12-05": 1440,
       "2026-12-04": 1440,
